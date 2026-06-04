@@ -1,0 +1,102 @@
+2025-07-19 10:18:54 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "TODO_LIST" not found; SQL statement:
+select todo0_.id as id1_0_, todo0_.priority as priority2_0_, todo0_.status as status3_0_, todo0_.todo as todo4_0_ from todo_list todo0_ [42102-214]
+2025-07-19 10:18:55 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "TODO_LIST" not found; SQL statement:
+select todo0_.id as id1_0_0_, todo0_.priority as priority2_0_0_, todo0_.status as status3_0_0_, todo0_.todo as todo4_0_0_ from todo_list todo0_ where todo0_.id=? [42102-214]
+2025-07-19 10:18:55 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "TODO_LIST" not found; SQL statement:
+select todo0_.id as id1_0_0_, todo0_.priority as priority2_0_0_, todo0_.status as status3_0_0_, todo0_.todo as todo4_0_0_ from todo_list todo0_ where todo0_.id=? [42102-214]
+2025-07-19 10:18:57 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "TODO_LIST" not found; SQL statement:
+insert into todo_list (id, priority, status, todo) values (default, ?, ?, ?) [42102-214]
+2025-07-19 10:18:58 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "TODO_LIST" not found; SQL statement:
+select todo0_.id as id1_0_0_, todo0_.priority as priority2_0_0_, todo0_.status as status3_0_0_, todo0_.todo as todo4_0_0_ from todo_list todo0_ where todo0_.id=? [42102-214]
+2025-07-19 10:18:58 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "TODO_LIST" not found; SQL statement:
+select todo0_.id as id1_0_0_, todo0_.priority as priority2_0_0_, todo0_.status as status3_0_0_, todo0_.todo as todo4_0_0_ from todo_list todo0_ where todo0_.id=? [42102-214]
+2025-07-19 10:18:58 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "TODO_LIST" not found; SQL statement:
+select todo0_.id as id1_0_0_, todo0_.priority as priority2_0_0_, todo0_.status as status3_0_0_, todo0_.todo as todo4_0_0_ from todo_list todo0_ where todo0_.id=? [42102-214]
+2025-07-19 10:18:58 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "TODO_LIST" not found; SQL statement:
+select todo0_.id as id1_0_0_, todo0_.priority as priority2_0_0_, todo0_.status as status3_0_0_, todo0_.todo as todo4_0_0_ from todo_list todo0_ where todo0_.id=? [42102-214]
+2025-07-19 10:18:59 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "TODO_LIST" not found; SQL statement:
+select todo0_.id as id1_0_0_, todo0_.priority as priority2_0_0_, todo0_.status as status3_0_0_, todo0_.todo as todo4_0_0_ from todo_list todo0_ where todo0_.id=? [42102-214]
+2025-07-19 10:18:59 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "TODO_LIST" not found; SQL statement:
+select todo0_.id as id1_0_0_, todo0_.priority as priority2_0_0_, todo0_.status as status3_0_0_, todo0_.todo as todo4_0_0_ from todo_list todo0_ where todo0_.id=? [42102-214]
+2025-07-19 10:19:00 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "TODO_LIST" not found; SQL statement:
+select todo0_.id as id1_0_, todo0_.priority as priority2_0_, todo0_.status as status3_0_, todo0_.todo as todo4_0_ from todo_list todo0_ [42102-214]
+2025-07-19 10:24:36 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "TODO_LIST" not found; SQL statement:
+select todo0_.id as id1_0_, todo0_.priority as priority2_0_, todo0_.status as status3_0_, todo0_.todo as todo4_0_ from todo_list todo0_ [42102-214]
+2025-07-19 10:24:37 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "TODO_LIST" not found; SQL statement:
+select todo0_.id as id1_0_0_, todo0_.priority as priority2_0_0_, todo0_.status as status3_0_0_, todo0_.todo as todo4_0_0_ from todo_list todo0_ where todo0_.id=? [42102-214]
+2025-07-19 10:24:38 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "TODO_LIST" not found; SQL statement:
+select todo0_.id as id1_0_0_, todo0_.priority as priority2_0_0_, todo0_.status as status3_0_0_, todo0_.todo as todo4_0_0_ from todo_list todo0_ where todo0_.id=? [42102-214]
+2025-07-19 10:24:40 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "TODO_LIST" not found; SQL statement:
+insert into todo_list (id, priority, status, todo) values (default, ?, ?, ?) [42102-214]
+2025-07-19 10:24:41 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "TODO_LIST" not found; SQL statement:
+select todo0_.id as id1_0_0_, todo0_.priority as priority2_0_0_, todo0_.status as status3_0_0_, todo0_.todo as todo4_0_0_ from todo_list todo0_ where todo0_.id=? [42102-214]
+2025-07-19 10:24:41 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "TODO_LIST" not found; SQL statement:
+select todo0_.id as id1_0_0_, todo0_.priority as priority2_0_0_, todo0_.status as status3_0_0_, todo0_.todo as todo4_0_0_ from todo_list todo0_ where todo0_.id=? [42102-214]
+2025-07-19 10:24:41 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "TODO_LIST" not found; SQL statement:
+select todo0_.id as id1_0_0_, todo0_.priority as priority2_0_0_, todo0_.status as status3_0_0_, todo0_.todo as todo4_0_0_ from todo_list todo0_ where todo0_.id=? [42102-214]
+2025-07-19 10:24:41 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "TODO_LIST" not found; SQL statement:
+select todo0_.id as id1_0_0_, todo0_.priority as priority2_0_0_, todo0_.status as status3_0_0_, todo0_.todo as todo4_0_0_ from todo_list todo0_ where todo0_.id=? [42102-214]
+2025-07-19 10:24:42 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "TODO_LIST" not found; SQL statement:
+select todo0_.id as id1_0_0_, todo0_.priority as priority2_0_0_, todo0_.status as status3_0_0_, todo0_.todo as todo4_0_0_ from todo_list todo0_ where todo0_.id=? [42102-214]
+2025-07-19 10:24:42 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "TODO_LIST" not found; SQL statement:
+select todo0_.id as id1_0_0_, todo0_.priority as priority2_0_0_, todo0_.status as status3_0_0_, todo0_.todo as todo4_0_0_ from todo_list todo0_ where todo0_.id=? [42102-214]
+2025-07-19 10:24:43 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "TODO_LIST" not found; SQL statement:
+select todo0_.id as id1_0_, todo0_.priority as priority2_0_, todo0_.status as status3_0_, todo0_.todo as todo4_0_ from todo_list todo0_ [42102-214]
+2025-07-19 10:30:00 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "TODO_LIST" not found; SQL statement:
+select todo0_.id as id1_0_, todo0_.priority as priority2_0_, todo0_.status as status3_0_, todo0_.todo as todo4_0_ from todo_list todo0_ [42102-214]
+2025-07-19 10:30:01 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "TODO_LIST" not found; SQL statement:
+select todo0_.id as id1_0_0_, todo0_.priority as priority2_0_0_, todo0_.status as status3_0_0_, todo0_.todo as todo4_0_0_ from todo_list todo0_ where todo0_.id=? [42102-214]
+2025-07-19 10:30:02 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "TODO_LIST" not found; SQL statement:
+select todo0_.id as id1_0_0_, todo0_.priority as priority2_0_0_, todo0_.status as status3_0_0_, todo0_.todo as todo4_0_0_ from todo_list todo0_ where todo0_.id=? [42102-214]
+2025-07-19 10:30:05 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "TODO_LIST" not found; SQL statement:
+insert into todo_list (id, priority, status, todo) values (default, ?, ?, ?) [42102-214]
+2025-07-19 10:30:05 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "TODO_LIST" not found; SQL statement:
+select todo0_.id as id1_0_0_, todo0_.priority as priority2_0_0_, todo0_.status as status3_0_0_, todo0_.todo as todo4_0_0_ from todo_list todo0_ where todo0_.id=? [42102-214]
+2025-07-19 10:30:06 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "TODO_LIST" not found; SQL statement:
+select todo0_.id as id1_0_0_, todo0_.priority as priority2_0_0_, todo0_.status as status3_0_0_, todo0_.todo as todo4_0_0_ from todo_list todo0_ where todo0_.id=? [42102-214]
+2025-07-19 10:30:06 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "TODO_LIST" not found; SQL statement:
+select todo0_.id as id1_0_0_, todo0_.priority as priority2_0_0_, todo0_.status as status3_0_0_, todo0_.todo as todo4_0_0_ from todo_list todo0_ where todo0_.id=? [42102-214]
+2025-07-19 10:30:07 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "TODO_LIST" not found; SQL statement:
+select todo0_.id as id1_0_0_, todo0_.priority as priority2_0_0_, todo0_.status as status3_0_0_, todo0_.todo as todo4_0_0_ from todo_list todo0_ where todo0_.id=? [42102-214]
+2025-07-19 10:30:07 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "TODO_LIST" not found; SQL statement:
+select todo0_.id as id1_0_0_, todo0_.priority as priority2_0_0_, todo0_.status as status3_0_0_, todo0_.todo as todo4_0_0_ from todo_list todo0_ where todo0_.id=? [42102-214]
+2025-07-19 10:30:08 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "TODO_LIST" not found; SQL statement:
+select todo0_.id as id1_0_0_, todo0_.priority as priority2_0_0_, todo0_.status as status3_0_0_, todo0_.todo as todo4_0_0_ from todo_list todo0_ where todo0_.id=? [42102-214]
+2025-07-19 10:30:08 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "TODO_LIST" not found; SQL statement:
+select todo0_.id as id1_0_, todo0_.priority as priority2_0_, todo0_.status as status3_0_, todo0_.todo as todo4_0_ from todo_list todo0_ [42102-214]
+2025-07-24 12:19:37 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "TODO_LIST" not found (this database is empty); SQL statement:
+select todo0_.id as id1_0_, todo0_.priority as priority2_0_, todo0_.status as status3_0_, todo0_.todo as todo4_0_ from todo_list todo0_ [42104-214]
